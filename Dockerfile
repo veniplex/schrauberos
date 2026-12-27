@@ -19,7 +19,7 @@
 # Basisimage per Digest festgelegt (Lieferkette): ein verschobenes Tag ändert den Build nicht. Dependabot (docker) schlägt neue Digests als Pull
 # Request vor. Von Hand erneuern: Digest des Tags (Index über alle Architekturen) aus dem Docker-Hub-Register lesen und hier ersetzen.
 # Node 26 ("Lithium") ist seit dem 28.10.2026 LTS (Wartung bis 04/2029); ungerade Hauptversionen (25, 27 …) sind nie LTS. Die Patchversion ist ausdrücklich genannt und mindestens sieben Tage alt (Lieferkette).
-FROM node:26.13.0-slim@sha256:5adad64f9a1fca2d51972caa65983634c8a774eb300d72b20f7f2a0f60368072 AS base
+FROM node:26.15.1-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS base
 ENV NEXT_TELEMETRY_DISABLED=1
 WORKDIR /app
 
